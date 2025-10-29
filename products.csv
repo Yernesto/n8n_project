@@ -1,0 +1,4 @@
+id,category,name,colors,sizes,price,material,image_url
+101,hoodie,Classic Hoodie,"black;red;white","S;M;L;XL",59,cotton,https://example.com/h_101.jpg
+202,backpack,Urban Backpack,"blue;red;green","-",69,nylon,https://example.com/b_202.jpg
+303,shoes,Sport Shoes,"black;white","40;41;42;43;44",89,leather,https://example.com/s_303.jpg
