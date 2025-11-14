@@ -1,0 +1,5 @@
+id,category,name,colors,sizes,price,material
+101,hoodie,Classic Black Hoodie,black;white,S;M;L;XL,59,cotton
+102,hoodie,Premium Grey Hoodie,grey;black,M;L;XL,79,cotton
+201,tshirt,Minimalist White T-Shirt,white;black,S;M;L,25,cotton
+301,sneakers,Running Sneakers,black;blue,41;42;43,89,mesh
